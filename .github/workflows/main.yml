@@ -1,0 +1,13 @@
+name : Ehtasham yasin
+on:
+  push:
+    branches: [ main ]
+  
+jobs:
+  deployment: 
+     runs-on: ubuntu-latest
+
+     steps:
+       - name: greetings
+         run: echo " hello "
+  
